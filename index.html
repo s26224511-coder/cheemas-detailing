@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+		<title>CHEEMAS DETAILING - Home</title>
+		<link rel="stylesheet" href="css/style.css" type="text/css" />
+		<!--[if IE 7]>
+			<link rel="stylesheet" href="css/ie7.css" type="text/css" />
+		<![endif]-->
+	</head>
+	<body>
+		<div class="page">
+			<div class="header">
+				<a href="index.html" id="logo">CHEEMAS DETAILING</a>
+				<ul>
+					<li class="selected"><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="blog.html">Blog</a></li>
+					<li><a href="services.html">Services</a></li>
+				</ul>
+			</div>
+			<div class="body">
+				<p id="template-credit">This site was built from the free template
+				<a href="https://freewebsitetemplates.com/preview/genericwebsitetemplate/index.html">Generic Website Template (click to see the original)</a>.</p>
+
+				<div id="featured">
+					<h3>Your Car Deserves Better</h3>
+					<p>Welcome to CHEEMAS DETAILING, where every car is treated like a showroom car. We hand wash, polish and protect your paint so it shines like new and stays that way. Whether it is your daily commuter or your weekend pride and joy, we give it the care it deserves.</p>
+					<input type="button" value="Our Services" onClick="parent.location='services.html'"/>
+				</div>
+
+				<ul class="blog">
+					<li>
+						<div>
+							<a href="services.html"><img src="images/car1.jpg" alt="Exterior wash and wax"/></a>
+							<p>Exterior Wash &amp; Wax: a gentle hand wash, clay bar and wax that leaves your paint glossy and protected.</p>
+							<a href="services.html">Learn more</a>
+						</div>
+					</li>
+					<li>
+						<div>
+							<a href="services.html"><img src="images/car2.jpg" alt="Interior deep clean"/></a>
+							<p>Interior Deep Clean: seats, carpets, dashboard and vents cleaned and freshened until it feels brand new.</p>
+							<a href="services.html">Learn more</a>
+						</div>
+					</li>
+					<li>
+						<div>
+							<a href="services.html"><img src="images/car3.jpg" alt="Ceramic coating"/></a>
+							<p>Ceramic Coating: long-lasting protection against dirt, water and sun that keeps the shine for years.</p>
+							<a href="services.html">Learn more</a>
+						</div>
+					</li>
+				</ul>
+
+				<div id="quote-box">
+					<h3>Get Your Free Instant Quote</h3>
+					<p>Type your name, pick your car size and package, then press the button. (Prices are for a small car, bigger cars cost a bit more.)</p>
+					<input type="text" id="customerName" placeholder="Your name" />
+					<select id="carSize">
+						<option value="1">Small car</option>
+						<option value="1.3">Sedan / Wagon</option>
+						<option value="1.6">SUV / Van</option>
+					</select>
+					<select id="package">
+						<option value="8000">Exterior Wash &amp; Wax (&yen;8,000)</option>
+						<option value="12000">Interior Deep Clean (&yen;12,000)</option>
+						<option value="60000">Ceramic Coating (&yen;60,000)</option>
+					</select>
+					<br />
+					<label><input type="checkbox" id="veryDirty" /> Very dirty / pet hair (+&yen;3,000)</label>
+					<br />
+					<button onclick="getQuote()">Get My Quote</button>
+					<p id="quoteResult"></p>
+				</div>
+			</div>
+			<div class="footer">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="blog.html">Blog</a></li>
+					<li><a href="services.html">Services</a></li>
+				</ul>
+				<p>&#169; 2026 CHEEMAS DETAILING | Student ID: 26224511 | SHEHRYAR HABIB CHEEMA</p>
+			</div>
+		</div>
+		<script src="js/script.js"></script>
+	</body>
+</html>
